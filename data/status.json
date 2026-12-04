@@ -1,15 +1,17 @@
 {
- "lastCheck": "2026-12-03T03:46:52Z",
- "lastOk": "2026-12-03T03:46:52Z",
+ "lastCheck": "2026-12-04T05:11:40Z",
+ "lastOk": "2026-12-04T05:11:40Z",
  "ok": true,
- "lastResult": "622 mixes on the blog, 0 new",
- "postsTotal": 622,
- "mixes": 622,
- "withTracklist": 565,
+ "lastResult": "623 mixes on the blog, 1 new (Ambient Jazz Mornings)",
+ "postsTotal": 623,
+ "mixes": 623,
+ "withTracklist": 566,
  "tracklistsFromComments": 1,
- "newThisRun": [],
- "mixcloudMatched": 514,
- "coversSaved": 0,
+ "newThisRun": [
+  "2026-12-ambient-jazz-mornings"
+ ],
+ "mixcloudMatched": 515,
+ "coversSaved": 1,
  "notes": [],
  "albums": {
   "listed": 462,
