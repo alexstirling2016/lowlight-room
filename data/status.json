@@ -1,17 +1,15 @@
 {
- "lastCheck": "2026-12-24T11:26:48Z",
- "lastOk": "2026-12-24T11:26:48Z",
+ "lastCheck": "2026-12-25T11:29:41Z",
+ "lastOk": "2026-12-25T11:29:41Z",
  "ok": true,
- "lastResult": "624 mixes on the blog, 1 new (2026 Favorite Ambient Albums)",
+ "lastResult": "624 mixes on the blog, 0 new",
  "postsTotal": 624,
  "mixes": 624,
  "withTracklist": 567,
  "tracklistsFromComments": 1,
- "newThisRun": [
-  "2026-12-2026-favorite-ambient-albums"
- ],
+ "newThisRun": [],
  "mixcloudMatched": 516,
- "coversSaved": 1,
+ "coversSaved": 0,
  "notes": [],
  "albums": {
   "listed": 462,
